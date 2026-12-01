@@ -9,7 +9,7 @@
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="icon" href="/favicon-32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-<meta name="theme-color" content="#0A3A46">
+<meta name="theme-color" content="#0E1A6B">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="cs_CZ">
 <meta property="og:site_name" content="Profit Chefs">
@@ -25,13 +25,13 @@
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
 /* VOICE: věcný, klidný, vykání. Web je vizitka pro lidi, kteří jednoho ze zakladatelů už znají.
-   COLOUR and TYPE: schválená identita. Petrolejová a žlutá, logo rostoucí sloupce, písmo Archivo na všechno
+   COLOUR and TYPE: schválená identita. Kobaltová a mátová (tlačítko na světlém pozadí kobaltové, na tmavém mátové), logo rostoucí sloupce, písmo Archivo na všechno
    LAYOUT: zarovnání vlevo, linkované řádky místo karet, žádný pohyb */
 :root{
   color-scheme: light;
-  --paper:#FFFFFF;--mist:#EAF2F4;--ink:#13232A;--soft:#4C5B61;--line:#D3DEE1;
-  --herb:#0F5C6E;--herb-deep:#0A3A46;--saffron:#FFC53D;--saffron-hover:#EDB32B;
-  --on-deep:#D2E3E7;--on-deep-mute:#AFC8CE;--on-deep-line:#4F8592;
+  --paper:#FFFFFF;--mist:#EEF1FE;--ink:#10142B;--soft:#4B5270;--line:#D5DAF0;
+  --herb:#2340E8;--herb-deep:#0E1A6B;--saffron:#5FE3B5;--saffron-hover:#48D2A2;
+  --on-deep:#D9DEFA;--on-deep-mute:#AAB3E6;--on-deep-line:#4C5BB8;
   --display:"Archivo",Arial,sans-serif;
   --body:"Archivo",Arial,sans-serif;
   --mono:"Archivo",Arial,sans-serif;
@@ -49,8 +49,10 @@ h2{font-size:clamp(1.7rem,3.2vw,2.3rem);line-height:1.12;font-weight:700}
 h3{font-size:1.2rem;line-height:1.3;font-weight:600}
 p{margin:0}
 .lead{font-size:1.15rem;color:var(--soft);max-width:38em}
-.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;border-radius:8px;font-weight:600;text-decoration:none;color:var(--ink);background:var(--saffron)}
-.btn:hover{background:var(--saffron-hover)}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;border-radius:8px;font-weight:600;text-decoration:none;color:#fff;background:var(--herb)}
+.btn:hover{background:var(--herb-deep)}
+.contact .btn{background:var(--saffron);color:var(--ink)}
+.contact .btn:hover{background:var(--saffron-hover)}
 .link{font-weight:600;text-decoration:underline;text-underline-offset:4px}
 
 .top{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.95);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
