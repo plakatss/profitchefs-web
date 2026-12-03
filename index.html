@@ -124,6 +124,9 @@ section{padding:72px 0}
 .quotes li{padding:14px 0;border-bottom:1px solid var(--line);font-size:var(--fs-base)}
 .svc{margin:0;padding-left:1.1em;color:var(--soft)}
 .svc li{padding:2px 0}
+.svc-blocks{list-style:none;padding-left:0;display:flex;flex-direction:column;gap:10px}
+.svc-blocks b{color:var(--ink);font-weight:600;display:block}
+.note-ai{margin-top:18px;color:var(--soft);font-size:var(--fs-sm)}
 .cap{font-weight:600;font-size:var(--fs-sm);margin-top:6px}
 .ai{margin-top:48px;padding-top:28px;border-top:1.5px solid var(--ink);display:grid;grid-template-columns:minmax(0,0.8fr) minmax(0,1.2fr);gap:32px}
 .ai p{color:var(--soft)}
@@ -212,6 +215,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
       <li><a href="#pro-koho">Pro koho</a></li>
       <li><a href="#my">Kdo jsme</a></li>
       <li><a href="#pomoc">S čím pomůžeme</a></li>
+      <li><a href="#ai">AI</a></li>
       <li><a href="#postup">Jak pracujeme</a></li>
     </ul>
     <a class="btn btn-sm" href="#kontakt"><span class="l">Domluvit schůzku</span><span class="s">Kontakt</span></a>
@@ -221,6 +225,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
         <li><a href="#pro-koho">Pro koho</a></li>
         <li><a href="#my">Kdo jsme</a></li>
         <li><a href="#pomoc">S čím pomůžeme</a></li>
+      <li><a href="#ai">AI</a></li>
         <li><a href="#postup">Jak pracujeme</a></li>
         <li><a href="#kontakt">Kontakt</a></li>
       </ul>
@@ -234,15 +239,15 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
   <div class="wrap hero-grid">
     <div class="hero-copy">
       <h1>Víc zisku, míň nervů. Ukážeme jak a pomůžeme to zavést.</h1>
-      <p class="lead">Jeden z nás řeší finance, plánování a provoz. Druhý zákazníky, marketing a online prodej. Na vaši firmu se díváme společně, protože víc zakázek pomůže jen tehdy, když na nich firma vydělá a provoz je zvládne.</p>
+      <p class="lead">Jeden z nás umí řídit firmu: finance, provoz i lidi. Druhý ví, jak jí přivést zákazníky marketingem a online prodejem. Na vaší firmě pracujeme společně, protože víc zakázek pomůže jen tehdy, když na nich firma vydělá a provoz je zvládne.</p>
       <div class="cta-row">
         <a class="btn" href="#kontakt">Domluvit schůzku</a>
       </div>
       <p class="for">Pro výrobní firmy, distribuce a eshopy s obratem od 5 po stovky milionů korun.</p>
     </div>
     <div class="duo">
-      <figure><img src="/petr.jpg" alt="Petr Jakubek" width="900" height="900"><figcaption><b>Petr Jakubek</b><span>finance, řízení a provoz</span></figcaption></figure>
-      <figure><img src="/matej.jpg" alt="Matěj Slezák" width="900" height="900"><figcaption><b>Matěj Slezák</b><span>online prodej, marketing a AI</span></figcaption></figure>
+      <figure><img src="/petr.jpg" alt="Petr Jakubek" width="900" height="900"><figcaption><b>Petr Jakubek</b><span>řízení, finance a digitalizace</span></figcaption></figure>
+      <figure><img src="/matej.jpg" alt="Matěj Slezák" width="900" height="900"><figcaption><b>Matěj Slezák</b><span>růst, marketing a online prodej</span></figcaption></figure>
     </div>
   </div>
 </div>
@@ -250,8 +255,8 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 <div class="wrap">
   <div class="stats" aria-label="Naše praxe v číslech">
     <ul>
-      <li><b>18 let</b><span>Petr ve financích a vedení firem</span></li>
-      <li><b>9 zemí</b><span>kde Petr vedl finance a provoz</span></li>
+      <li><b>18 let</b><span>Petr ve vedení firem</span></li>
+      <li><b>9 zemí</b><span>kde Petr řídil firmy a jejich provoz</span></li>
       <li><b>10+ let</b><span>Matěj v online prodeji</span></li>
       <li><b>300+</b><span>eshopů a firem, kterým Matěj radil</span></li>
       <li><b>500+</b><span>videí o marketingu, eshopech a AI</span></li>
@@ -294,16 +299,16 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
           <img src="/petr.jpg" alt="" width="900" height="900">
           <div>
             <h3>Petr Jakubek</h3>
-            <span class="role">Finance, řízení a provoz</span>
+            <span class="role">Řízení, finance a digitalizace</span>
           </div>
           <a class="li-link" href="https://www.linkedin.com/in/petr-jakubek-74b2298a/" aria-label="LinkedIn profil Petra Jakubka"><span aria-hidden="true">in</span></a>
         </div>
-        <p class="sum">Osmnáct let se pohybuje ve financích a vedení výrobních a průmyslových firem. V ředitelských rolích měl na starosti finance, IT a administrativu v Česku, na Slovensku, ve východní Evropě a na Balkáně.</p>
+        <p class="sum">18 let ve vedení firem v 9 zemích, od výroby po nadnárodní skupiny. Jako jednatel a člen představenstva odpovídal za výsledky, finance i provoz a vedl zavádění ERP.</p>
         <ul class="cv">
-          <li><span class="y">2024 - 2026</span><span><b>ALINVEST</b><br><span class="d">finanční ředitel</span></span></li>
-          <li><span class="y">2022 - 2024</span><span><b>Metso</b><br><span class="d">finanční ředitel pro Srbsko a Severní Makedonii, poté administrativní ředitel pro Balkán</span></span></li>
-          <li><span class="y">2021 - 2022</span><span><b>MAPRO</b><br><span class="d">ředitel divize automatizace</span></span></li>
-          <li><span class="y">2016 - 2021</span><span><b>Metso</b><br><span class="d">administrativní ředitel pro ČR a SK, poté pro Rumunsko a východní Evropu</span></span></li>
+          <li><span class="y">2024 - 2026</span><span><b>ALINVEST</b><br><span class="d">CFO a člen představenstva, podpora digitalizačních projektů MTX Group</span></span></li>
+          <li><span class="y">2022 - 2024</span><span><b>Metso (Balkán)</b><br><span class="d">jednatel, přímá odpovědnost za finance, ICT, governance a HSE</span></span></li>
+          <li><span class="y">2021 - 2022</span><span><b>MAPRO</b><br><span class="d">ředitel divize automatizace, plná odpovědnost za výsledky divize</span></span></li>
+          <li><span class="y">2016 - 2021</span><span><b>Metso (východní Evropa)</b><br><span class="d">jednatel, přímá odpovědnost za finance, ICT, governance a HSE</span></span></li>
           <li><span class="y">2011 - 2016</span><span><b>Austin Powder</b><br><span class="d">finanční manažer dvou dceřiných firem, fúze v ČR a SK, zavedení ERP</span></span></li>
           <li><span class="y">2008 - 2011</span><span><b>Exerion</b><br><span class="d">ekonom a analytik</span></span></li>
         </ul>
@@ -313,11 +318,11 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
           <img src="/matej.jpg" alt="" width="900" height="900">
           <div>
             <h3>Matěj Slezák</h3>
-            <span class="role">Online prodej, marketing a AI</span>
+            <span class="role">Růst, marketing a online prodej</span>
           </div>
           <a class="li-link" href="https://www.linkedin.com/in/matej-slezak/" aria-label="LinkedIn profil Matěje Slezáka"><span aria-hidden="true">in</span></a>
         </div>
-        <p class="sum">Přes 10 let dělá online marketing a radil víc než 300 eshopům a firmám. Sám založil mezinárodní startup, jednal s investory a svůj podíl nakonec prodal. Firmám radí, co změnit na eshopu, webu a v marketingu, aby víc vydělaly, a učí jejich lidi pracovat s AI.</p>
+        <p class="sum">Přes 10 let řídí online prodej a marketing firem, od strategie po měřitelné výsledky. Radil víc než 300 eshopům a firmám, založil a vedl mezinárodní startup Localgrapher.com (svůj podíl prodal) a spoluzaložil OnlineMediator.cz.</p>
         <ul class="cv">
           <li><span class="y">2020 - dnes</span><span><b>MatejSlezak.cz</b><br><span class="d">poradce pro eshopy a online prodej, 500+ videí o marketingu, eshopech a AI</span></span></li>
           <li><span class="y">2023 - dnes</span><span><b>OnlineMediator.cz</b><br><span class="d">spoluzakladatel neziskové organizace pro mimosoudní řešení spotřebitelských sporů</span></span></li>
@@ -339,25 +344,27 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
     <div class="branches">
       <div class="branch">
         <div>
-          <h3>Finance a provoz</h3>
+          <h3>Řízení, finance a digitalizace</h3>
         </div>
         <ul class="quotes">
           <li>„Kolik je na účtu, vím. Kolik jsme opravdu vydělali, se dozvím až od účetní.“</li>
           <li>„Tržby rostou, ale na konci roku mi zbyde pořád stejně.“</li>
           <li>„Všechno jde přese mě. Když odjedu na čtrnáct dní, firma stojí.“</li>
+          <li>„Každý report je jiný Excel a čísla nesedí.“</li>
+          <li>„ERP máme, ale používáme ho tak ze 30 %.“</li>
+          <li>„Faktury přepisujeme ručně a schvalujeme je mailem.“</li>
         </ul>
         <p class="cap">Co s tím uděláme</p>
-        <ul class="svc">
-          <li>Přehled, kolik firma vydělává a na čem</li>
-          <li>Marže a náklady: kde zisk utíká</li>
-          <li>Plán cash flow, ať víte dopředu, kolik bude na účtu</li>
-          <li>Jasné odpovědnosti a postupy, aby firma běžela i bez vás</li>
-          <li>Výběr ERP a e-fakturace, dohled nad zavedením</li>
+        <ul class="svc svc-blocks">
+          <li><b>Řízení firmy:</b> strategie a plán na 1-3 roky, řízení podle čísel místo pocitu, jasné odpovědnosti a pravomoci, firma, která nestojí na majiteli, jednání s bankou a investory</li>
+          <li><b>Finance a controlling:</b> zisk podle zákazníků a produktů, marže, cash flow, rozpočet, přehledný reporting pro majitele</li>
+          <li><b>Provoz a procesy:</b> nákup, sklad, výroba a objednávky, postupy, které tým dodržuje i bez vás</li>
+          <li><b>Digitalizace uvnitř firmy:</b> výběr a zavedení ERP, elektronické faktury a doklady (vytěžování, schvalování, archiv), plánování a reporting v Power BI místo desítek Excelů, automatizace rutinní práce</li>
         </ul>
       </div>
       <div class="branch">
         <div>
-          <h3>Online prodej a marketing</h3>
+          <h3>Růst, marketing a online prodej</h3>
         </div>
         <ul class="quotes">
           <li>„V online prodeji nám ujíždí vlak. Jen nevím, kde začít, abych nevyhodil peníze oknem.“</li>
@@ -365,14 +372,42 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
           <li>„Eshop máme, ale nikdo se mu pořádně nevěnuje. Přitom by mohl vydělávat.“</li>
         </ul>
         <p class="cap">Co s tím uděláme</p>
-        <ul class="svc">
-          <li>Co, komu a kde prodávat online</li>
-          <li>Zadání eshopu nebo webu, výběr dodavatele a dohled nad ním</li>
-          <li>Reklama a marketing, u kterých víte, kolik přinesly</li>
-          <li>Úpravy eshopu a cen, aby víc návštěvníků nakoupilo</li>
-          <li>Práce s AI: zaškolíme vaše lidi a zavedeme ji do běžné práce</li>
+        <ul class="svc svc-blocks">
+          <li><b>Obchodní a marketingová strategie:</b> komu, co a za kolik prodávat, výběr trhů a kanálů, ceny, marketingový plán a rozpočet navázaný na marže</li>
+          <li><b>Online prodej:</b> zadání eshopu nebo webu a dohled nad ním, B2B objednávkový portál pro odběratele, prodej do zahraničí</li>
+          <li><b>Marketing, u kterého víte, kolik přinesl:</b> reklama, reporting marketingu pro majitele, řízení agentur a dodavatelů</li>
+          <li><b>Digitalizace směrem k zákazníkovi:</b> CRM, automatizace marketingu a zákaznické péče, napojení eshopu na sklad a fakturaci</li>
         </ul>
       </div>
+    </div>
+  </div>
+</section>
+
+<section id="ai" class="band" aria-labelledby="h-ai">
+  <div class="wrap">
+    <div class="head">
+      <h2 id="h-ai">AI napříč firmou</h2>
+      <p class="lead">AI zavádíme tam, kde šetří čas a peníze: v kanceláři, ve skladu i v prodeji. Začneme jednoduchými nástroji a proškolíme tým. Na složitější řešení přivedeme ověřené specialisty a dohlédneme, aby přinesla výsledek.</p>
+    </div>
+    <div class="rows">
+      <div class="row"><h3>Uvnitř firmy</h3><p>Vytěžování a třídění dokladů, asistenti na rutinní agendu, rychlejší analýzy a reporty, interní znalostní báze.</p></div>
+      <div class="row"><h3>Směrem k zákazníkovi</h3><p>AI v prodeji, marketingu a zákaznické péči.</p></div>
+      <div class="row"><h3>Lidé</h3><p>Proškolíme tým, aby AI používal bezpečně a s rozmyslem. AI je pomocník, ne náhrada lidí.</p></div>
+      <div class="row"><h3>Složitější řešení</h3><p>Na integrace do ERP, vlastní aplikace a agenty máme ověřené specialisty. My hlídáme zadání, přínos a výsledek.</p></div>
+    </div>
+    <p class="note-ai">AI vede Matěj, Petr k tomu přidává znalost procesů a čísel.</p>
+  </div>
+</section>
+
+<section id="vedeni" aria-labelledby="h-vedeni">
+  <div class="wrap">
+    <div class="head">
+      <h2 id="h-vedeni">Fractional a interim management</h2>
+      <p class="lead">Zkušené vedení firmy, financí, provozu, obchodu a marketingu nebo digitalizace. Na část úvazku, nebo na přechodnou dobu.</p>
+    </div>
+    <div class="rows">
+      <div class="row"><h3>Fractional management</h3><p>Vedení na část úvazku, dlouhodobě, třeba 1-2 dny v týdnu. Pro firmy, které zkušeného člověka do vedení potřebují, ale ne na plný úvazek.</p></div>
+      <div class="row"><h3>Interim management</h3><p>Když firma přijde o klíčového člověka nebo prochází zásadní změnou, převezmeme na přechodnou dobu vedení firmy, financí, provozu nebo obchodu a marketingu a předáme je připravenému týmu.</p></div>
     </div>
   </div>
 </section>
@@ -385,7 +420,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
     </div>
     <div class="rows">
       <div class="row"><h3>Zakázky, na kterých vyděláte</h3><p>Matěj řeší, jak získat víc zakázek. Petr počítá, co z nich po slevách, dopravě a nákladech zbyde, a plánuje, aby je firma stihla vyrobit a dodat.</p></div>
-      <div class="row"><h3>Online prodej napojený na sklad a fakturaci</h3><p>Eshopy ani systémy sami nestavíme. Navrhneme, jak má online prodej u vás fungovat, pomůžeme vybrat dodavatele a pohlídáme, aby výsledek seděl na vaše ERP, sklad, ceníky a fakturaci.</p></div>
+      <div class="row"><h3>Digitalizace, která do sebe zapadá</h3><p>Eshopy ani systémy sami nestavíme. Petr řeší digitalizaci uvnitř firmy: doklady, faktury, ERP, plánování a reporting. Matěj tu směrem k zákazníkovi: eshop, marketing a CRM. Pomůžeme vybrat dodavatele a pohlídáme, aby to do sebe zapadalo.</p></div>
       <div class="row"><h3>Oba pohlídáme, že to do sebe zapadá</h3><p>Nemusíte sami hlídat, jestli si agentura, účetní a dodavatelé neprotiřečí. Poznáme vaši firmu, domluvíme se s vámi na postupu a oba dohlédneme, aby se dotáhl do konce.</p></div>
     </div>
   </div>
@@ -395,8 +430,8 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
   <div class="wrap">
     <div class="head"><h2 id="h-postup">Jak pracujeme</h2></div>
     <ol class="steps">
-      <li><b>Úvodní schůzka</b><em>u vás ve firmě</em><span>Řeknete nám, co vás trápí. My vám řekneme, jestli s tím umíme pomoct, nebo ne.</span></li>
-      <li><b>Rychloanalýza</b><em>dny, ne týdny</em><span>Projdeme vaše čísla, web nebo eshop. Rutinní rozbory nám zrychluje AI, takže brzy víte, kde firma nejvíc ztrácí a čím začít.</span></li>
+      <li><b>Úvodní konzultace zdarma</b><em>u vás ve firmě</em><span>Řeknete nám, co vás trápí. My vám řekneme, jestli s tím umíme pomoct, nebo ne.</span></li>
+      <li><b>Diagnostika firmy</b><em>2-3 dny, placená</em><span>Projdeme vaše čísla, procesy, web nebo eshop. Rutinní rozbory nám zrychluje AI, takže brzy víte, kde firma nejvíc ztrácí a čím začít.</span></li>
       <li><b>Zavedení změn</b><em>s vašimi lidmi</em><span>Změny zavádíme spolu s vašimi lidmi, ať je pak zvládnou držet sami. Kde je potřeba vývoj nebo nový systém, doporučíme dodavatele nebo pohlídáme toho vašeho.</span></li>
     </ol>
   </div>
@@ -419,9 +454,11 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
         </div>
         <label for="cf-topic">S čím potřebujete pomoct
           <select id="cf-topic" name="topic">
+            <option>Řízení firmy</option>
             <option>Finance a provoz</option>
+            <option>Digitalizace a ERP</option>
             <option>Online prodej a marketing</option>
-            <option>Práce s AI ve firmě</option>
+            <option>AI ve firmě</option>
             <option>Ještě nevím, asi od každého něco</option>
           </select>
         </label>
@@ -435,7 +472,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
       <div class="cards">
         <div class="card">
           <h3>Petr Jakubek</h3>
-          <span class="role">Finance, řízení a provoz</span>
+          <span class="role">Řízení, finance a digitalizace</span>
           <dl>
             <div><dt>Telefon</dt><dd><a href="tel:+420734760635">+420 734 760 635</a></dd></div>
             <div><dt>E-mail</dt><dd><a href="mailto:petr@profitchefs.cz">petr@profitchefs.cz</a></dd></div>
@@ -443,7 +480,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
         </div>
         <div class="card">
           <h3>Matěj Slezák</h3>
-          <span class="role">Online prodej, marketing a AI</span>
+          <span class="role">Růst, marketing a online prodej</span>
           <dl>
             <div><dt>Telefon</dt><dd><a href="tel:+420774180383">+420 774 180 383</a></dd></div>
             <div><dt>E-mail</dt><dd><a href="mailto:matej@profitchefs.cz">matej@profitchefs.cz</a></dd></div>
