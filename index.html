@@ -6,6 +6,9 @@
 <title>Profit Chefs | Poradenství pro výrobní firmy, distribuce a eshopy</title>
 <meta name="description" content="Profit Chefs: dva poradci pro majitele výrobních firem, distribucí a eshopů. Jeden řeší prodej a marketing, druhý finance a provoz. Víc zisku, míň nervů.">
 <link rel="canonical" href="https://profitchefs.cz/">
+<link rel="alternate" hreflang="cs" href="https://profitchefs.cz/">
+<link rel="alternate" hreflang="en" href="https://profitchefs.cz/en/">
+<link rel="alternate" hreflang="x-default" href="https://profitchefs.cz/">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="icon" href="/favicon-32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
@@ -172,6 +175,7 @@ section{padding:72px 0}
 footer{padding:28px 0;font-size:var(--fs-xs);color:var(--soft)}
 footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 
+.lang{display:flex;align-items:center}.lang a{display:inline-flex;align-items:center;gap:5px;padding:4px 5px;border-radius:6px;color:var(--soft);text-decoration:none;font-size:12px;font-weight:600;letter-spacing:.02em}.lang a:hover{color:var(--ink)}.lang a:focus-visible{outline:3px solid var(--herb);outline-offset:2px}.lang a[aria-current]{display:none}.lang .flag{display:block;width:16px;height:11px;border-radius:2px;box-shadow:0 0 0 1px rgba(16,20,43,.1)}
 @media (max-width:880px){
   .people,.branches,.contact-grid,.hero-grid{grid-template-columns:minmax(0,1fr)}
   .contact-grid .cards{order:-1}
@@ -182,7 +186,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
   .hero .lead{font-size:var(--fs-base)}
   .links{display:none}
   .mnav{display:block}
-  .btn-sm{margin-left:auto}
+  .lang{margin-left:auto}
   .nav{gap:10px;padding:10px 16px}
   .duo{max-width:420px}
   .row{grid-template-columns:minmax(0,1fr);gap:6px}
@@ -217,6 +221,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
       <li><a href="#ai">AI</a></li>
       <li><a href="#postup">Jak pracujeme</a></li>
     </ul>
+    <div class="lang" role="group" aria-label="Jazyk"><a href="/" hreflang="cs" lang="cs" aria-current="page"><svg class="flag" viewBox="0 0 30 20" width="21" height="14" aria-hidden="true"><rect width="30" height="20" fill="#D7141A"/><rect width="30" height="10" fill="#fff"/><path d="M0 0L15 10L0 20Z" fill="#11457E"/></svg><span>CZ</span></a><a href="/en/" hreflang="en" lang="en"><svg class="flag" viewBox="0 0 60 30" width="21" height="14" aria-hidden="true" preserveAspectRatio="none"><clipPath id="uk-c"><path d="M30 15h30v15zv15H0zH0V0zV0h30z"/></clipPath><path d="M0 0v30h60V0z" fill="#012169"/><path d="M0 0l60 30m0-30L0 30" stroke="#fff" stroke-width="6"/><path d="M0 0l60 30m0-30L0 30" clip-path="url(#uk-c)" stroke="#C8102E" stroke-width="4"/><path d="M30 0v30M0 15h60" stroke="#fff" stroke-width="10"/><path d="M30 0v30M0 15h60" stroke="#C8102E" stroke-width="6"/></svg><span>EN</span></a></div>
     <a class="btn btn-sm" href="#kontakt"><span class="l">Domluvit schůzku</span><span class="s">Kontakt</span></a>
     <details class="mnav" id="mnav">
       <summary aria-label="Menu"><svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><path d="M3 5h14M3 10h14M3 15h14" stroke="currentColor" stroke-width="2" stroke-linecap="round" fill="none"/></svg></summary>

@@ -1,0 +1,552 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Profit Chefs | Consulting for manufacturers, distributors and online stores</title>
+<meta name="description" content="Profit Chefs: two advisors for owners of manufacturing companies, distributors and online stores. One handles sales and marketing, the other finance and operations. More profit, fewer headaches.">
+<link rel="canonical" href="https://profitchefs.cz/en/">
+<link rel="alternate" hreflang="cs" href="https://profitchefs.cz/">
+<link rel="alternate" hreflang="en" href="https://profitchefs.cz/en/">
+<link rel="alternate" hreflang="x-default" href="https://profitchefs.cz/">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="theme-color" content="#0E1A6B">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="en_GB">
+<meta property="og:site_name" content="Profit Chefs">
+<meta property="og:url" content="https://profitchefs.cz/en/">
+<meta property="og:title" content="Profit Chefs - more profit, fewer headaches">
+<meta property="og:description" content="Profit Chefs: two advisors for owners of manufacturing companies, distributors and online stores. One handles sales and marketing, the other finance and operations. More profit, fewer headaches.">
+<meta property="og:image" content="https://profitchefs.cz/og-en.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+/* VOICE: věcný, klidný, vykání. Web je vizitka pro lidi, kteří jednoho ze zakladatelů už znají.
+   COLOUR and TYPE: schválená identita. Kobaltová a mátová (tlačítko na světlém pozadí kobaltové, na tmavém mátové), logo rostoucí sloupce, písmo Archivo na všechno
+   LAYOUT: zarovnání vlevo, linkované řádky místo karet, žádný pohyb */
+:root{--fs-xs:0.86rem;--fs-sm:0.94rem;--fs-base:1rem;--fs-lead:1.15rem;--fs-h3:1.25rem;
+  color-scheme: light;
+  --paper:#FFFFFF;--mist:#EEF1FE;--ink:#10142B;--soft:#4B5270;--line:#D5DAF0;
+  --herb:#2340E8;--herb-deep:#0E1A6B;--saffron:#5FE3B5;--saffron-hover:#48D2A2;
+  --on-deep:#D9DEFA;--on-deep-mute:#AAB3E6;--on-deep-line:#4C5BB8;
+  --display:"Archivo",Arial,sans-serif;
+  --body:"Archivo",Arial,sans-serif;
+  --mono:"Archivo",Arial,sans-serif;
+}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:84px;scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--body);font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:clip}
+a{color:var(--herb)}
+a:focus-visible{outline:3px solid var(--herb);outline-offset:3px}
+.wrap{max-width:1080px;margin:0 auto;padding:0 24px}
+h1,h2,h3{font-family:var(--display);margin:0;text-wrap:balance;letter-spacing:-0.015em;font-weight:800}
+h1{font-size:clamp(2.3rem,5.2vw,3.7rem);line-height:1.05;max-width:17em}
+h2{font-size:clamp(1.7rem,3.2vw,2.3rem);line-height:1.12;font-weight:700}
+h3{font-size:var(--fs-h3);line-height:1.3;font-weight:600}
+p{margin:0}
+.lead{font-size:var(--fs-lead);color:var(--soft);max-width:38em}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;border-radius:8px;font-weight:600;text-decoration:none;color:#fff;background:var(--herb)}
+.btn:hover{background:var(--herb-deep)}
+.contact .btn{background:var(--saffron);color:var(--ink)}
+.contact .btn:hover{background:var(--saffron-hover)}
+.link{font-weight:600;text-decoration:underline;text-underline-offset:4px}
+
+.top{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.95);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;gap:22px;padding:12px 24px}
+.logo{display:inline-flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink);font-family:var(--display);font-weight:800;white-space:nowrap}
+.logo .lp{fill:var(--herb)}.logo .la{fill:var(--saffron)}
+.links{display:flex;gap:24px;list-style:none;margin:0 0 0 auto;padding:0}
+.links a{color:var(--ink);text-decoration:none;font-size:var(--fs-sm)}
+.links a:hover{text-decoration:underline;text-underline-offset:5px}
+.btn-sm{min-height:42px;padding:0 18px;font-size:var(--fs-sm);white-space:nowrap}
+.btn-sm .s{display:none}
+.mnav{display:none;position:relative}
+.mnav summary{list-style:none;width:42px;height:42px;display:grid;place-items:center;border:1px solid var(--line);border-radius:8px;cursor:pointer;color:var(--ink)}
+.mnav summary::-webkit-details-marker{display:none}
+.mnav summary:focus-visible{outline:3px solid var(--herb);outline-offset:2px}
+.mnav ul{position:absolute;right:0;top:50px;margin:0;padding:8px;list-style:none;background:#fff;border:1px solid var(--line);border-radius:10px;min-width:210px;box-shadow:0 10px 30px rgba(0,0,0,.12)}
+.mnav a{display:block;padding:11px 12px;color:var(--ink);text-decoration:none;border-radius:6px}
+.mnav a:hover{background:var(--mist)}
+
+.hero{padding:64px 0 52px}
+.hero-grid{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,.62fr);gap:48px;align-items:center}
+.hero-copy{display:flex;flex-direction:column;gap:22px}
+.hero .for{font-size:var(--fs-sm);color:var(--soft)}
+.duo{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;align-items:start}
+.duo figure{margin:0;display:flex;flex-direction:column;gap:9px}
+.duo figure:nth-child(2){margin-top:46px}
+.duo img{width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;object-position:50% 18%;border-radius:20px;display:block;background:var(--mist)}
+.duo figcaption{font-size:var(--fs-xs);line-height:1.3;display:flex;flex-direction:column}
+.duo figcaption b{font-weight:700}
+.duo figcaption span{color:var(--soft)}
+.cta-row{display:flex;gap:20px;flex-wrap:wrap;align-items:center}
+
+.stats{border-top:1.5px solid var(--ink);border-bottom:1px solid var(--line)}
+.stats ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr))}
+.stats li{padding:22px 16px 22px 0;display:flex;flex-direction:column;gap:2px}
+.stats b{font-family:var(--display);font-size:1.9rem;line-height:1.1;font-weight:800;color:var(--herb-deep)}
+.stats span{font-size:var(--fs-sm);color:var(--soft)}
+
+section{padding:72px 0}
+.band{background:var(--mist)}
+.head{display:flex;flex-direction:column;gap:12px;margin-bottom:32px;max-width:40em}
+
+.people{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:48px}
+.person{display:flex;flex-direction:column;gap:18px}
+.person-head{display:flex;align-items:center;gap:16px}
+.li-link{margin-left:auto;flex:none;width:38px;height:38px;border-radius:8px;background:var(--herb);color:#fff;display:grid;place-items:center;text-decoration:none;font-weight:800;font-size:var(--fs-base);letter-spacing:-0.02em}
+.li-link:hover{background:var(--herb-deep)}
+.person img{width:76px;height:76px;flex:none;object-fit:cover;object-position:50% 18%;border-radius:50%;display:block;background:var(--mist)}
+.person .role{color:var(--herb);font-weight:600;font-size:var(--fs-sm)}
+.person .sum{color:var(--soft)}
+.cv{list-style:none;margin:0;padding:0;border-top:1.5px solid var(--ink)}
+.cv li{display:grid;grid-template-columns:118px minmax(0,1fr);gap:14px;padding:11px 0;border-bottom:1px solid var(--line);font-size:var(--fs-sm)}
+.cv .y{font-size:var(--fs-xs);font-weight:600;font-variant-numeric:tabular-nums;color:var(--soft);padding-top:2px}
+.cv b{font-weight:600}
+.cv span.d{color:var(--soft)}
+.reach{font-size:var(--fs-sm);color:var(--soft)}
+.reach b{color:var(--ink);font-weight:600}
+
+.rows{border-top:1.5px solid var(--ink)}
+.row{display:grid;grid-template-columns:minmax(0,0.8fr) minmax(0,1.2fr);gap:32px;padding:22px 0;border-bottom:1px solid var(--line)}
+.row h3{font-size:var(--fs-h3)}
+.row p{color:var(--soft)}
+.size{margin-top:22px;font-size:var(--fs-base)}
+.size b{font-weight:600}
+
+.branches{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:48px}
+.branch{display:flex;flex-direction:column;gap:16px}
+.quotes{list-style:none;margin:0;padding:0;border-top:1.5px solid var(--ink)}
+.quotes li{padding:14px 0;border-bottom:1px solid var(--line);font-size:var(--fs-base)}
+.svc{margin:0;padding-left:1.1em;color:var(--soft)}
+.svc li{padding:2px 0}
+.svc-blocks{list-style:none;padding-left:0;display:flex;flex-direction:column;gap:10px}
+.svc-blocks b{color:var(--ink);font-weight:600;display:block}
+.cap{font-weight:600;font-size:var(--fs-sm);margin-top:6px}
+.ai{margin-top:48px;padding-top:28px;border-top:1.5px solid var(--ink);display:grid;grid-template-columns:minmax(0,0.8fr) minmax(0,1.2fr);gap:32px}
+.ai p{color:var(--soft)}
+.ai p+p{margin-top:10px}
+.ai b{color:var(--ink);font-weight:600}
+
+.who{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.who article{background:var(--mist);border-radius:16px;padding:24px;display:flex;flex-direction:column;gap:10px}
+.who p{color:var(--soft)}
+.who .ic{fill:none;stroke:var(--herb);stroke-width:2.5;stroke-linejoin:round;stroke-linecap:round}
+.who .ia{fill:var(--saffron)}
+.entry{margin-top:20px;background:var(--herb-deep);color:#fff;border-radius:16px;padding:28px;display:grid;grid-template-columns:minmax(0,0.9fr) minmax(0,1.1fr);gap:32px}
+.entry h3{color:#fff;font-size:clamp(1.35rem,2.4vw,1.7rem);font-weight:700}
+.entry p{color:var(--on-deep);margin-top:10px}
+.entry ul{list-style:none;margin:0;padding:0;border-top:1.5px solid var(--on-deep-line)}
+.entry li{padding:12px 0;border-bottom:1px solid var(--on-deep-line);color:var(--on-deep)}
+.entry li b{color:#fff;font-weight:600}
+.entry .link{color:var(--saffron);display:inline-block;margin-top:14px}
+@media (max-width:880px){.entry{grid-template-columns:minmax(0,1fr);gap:18px;padding:22px}}
+.steps{margin:0;padding:0;list-style:none;counter-reset:s;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px;position:relative}
+.steps::before{content:"";position:absolute;left:24px;right:24px;top:23px;height:2px;background:var(--line)}
+.steps li{counter-increment:s;display:flex;flex-direction:column;gap:6px;position:relative}
+.steps li::before{content:counter(s);width:48px;height:48px;border-radius:50%;background:var(--herb);color:#fff;display:grid;place-items:center;font-family:var(--display);font-weight:800;font-size:var(--fs-h3);margin-bottom:10px;box-shadow:0 0 0 8px var(--paper)}
+.steps b{font-family:var(--display);font-size:var(--fs-h3);font-weight:700}
+.steps em{font-style:normal;font-size:var(--fs-xs);font-weight:600;color:var(--herb-deep);background:var(--saffron);border-radius:99px;padding:2px 10px;align-self:flex-start}
+.steps span{color:var(--soft)}
+
+.contact{background:var(--herb-deep);color:#fff}
+.contact h2{color:#fff}
+.contact .intro{color:var(--on-deep);font-size:var(--fs-base);margin-top:14px;max-width:34em}
+.contact-grid{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,.75fr);gap:48px;margin-top:36px;align-items:start}
+.cards{display:flex;flex-direction:column;gap:28px}
+.card a{color:#fff;text-decoration:underline;text-underline-offset:3px}
+.form{display:flex;flex-direction:column;gap:14px}
+.form .f2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.form label{display:flex;flex-direction:column;gap:5px;font-size:var(--fs-xs);color:var(--on-deep-mute)}
+.form input,.form select,.form textarea{font:inherit;font-size:var(--fs-base);color:var(--ink);background:#fff;border:1.5px solid transparent;border-radius:8px;padding:10px 12px;width:100%}
+.form textarea{resize:vertical;min-height:96px}
+.form input:focus-visible,.form select:focus-visible,.form textarea:focus-visible{outline:3px solid var(--saffron);outline-offset:1px}
+.form-foot{display:flex;gap:16px;align-items:center;flex-wrap:wrap}
+.form button.btn{border:0;font:inherit;font-weight:600;cursor:pointer}
+.form button.btn:focus-visible{outline:3px solid #fff;outline-offset:3px}
+.hp{position:absolute;left:-9999px;width:1px;height:1px;opacity:0}
+.form-note{font-size:var(--fs-sm);color:var(--on-deep)}
+.form-status{font-size:var(--fs-sm);color:#fff;flex-basis:100%}
+.card{border-top:1.5px solid var(--on-deep-line);padding-top:18px}
+.card h3{color:#fff}
+.card .role{color:var(--on-deep-mute);font-size:var(--fs-sm)}
+.card dl{margin:14px 0 0;display:flex;flex-direction:column;gap:8px}
+.card dt{font-size:var(--fs-xs);color:var(--on-deep-mute)}
+.card dd{margin:0;font-weight:600}
+footer{padding:28px 0;font-size:var(--fs-xs);color:var(--soft)}
+footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+
+.lang{display:flex;align-items:center}.lang a{display:inline-flex;align-items:center;gap:5px;padding:4px 5px;border-radius:6px;color:var(--soft);text-decoration:none;font-size:12px;font-weight:600;letter-spacing:.02em}.lang a:hover{color:var(--ink)}.lang a:focus-visible{outline:3px solid var(--herb);outline-offset:2px}.lang a[aria-current]{display:none}.lang .flag{display:block;width:16px;height:11px;border-radius:2px;box-shadow:0 0 0 1px rgba(16,20,43,.1)}
+@media (max-width:880px){
+  .people,.branches,.contact-grid,.hero-grid{grid-template-columns:minmax(0,1fr)}
+  .contact-grid .cards{order:-1}
+  .hero-grid{gap:28px}
+  .hero{padding:28px 0 36px}
+  .hero-copy{gap:16px}
+  h1{font-size:clamp(1.85rem,7vw,2.6rem)}
+  .hero .lead{font-size:var(--fs-base)}
+  .links{display:none}
+  .mnav{display:block}
+  .lang{margin-left:auto}
+  .nav{gap:10px;padding:10px 16px}
+  .duo{max-width:420px}
+  .row{grid-template-columns:minmax(0,1fr);gap:6px}
+  .stats ul{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .who{grid-template-columns:minmax(0,1fr)}
+  .steps{grid-template-columns:minmax(0,1fr);gap:28px}
+  .steps::before{left:23px;right:auto;top:24px;bottom:24px;width:2px;height:auto}
+  .steps li{padding-left:68px}
+  .steps li::before{position:absolute;left:0;top:0;margin:0}
+  section{padding:52px 0}
+}
+@media (max-width:460px){
+  .form .f2{grid-template-columns:minmax(0,1fr)}
+  .btn-sm .l{display:none}
+  .btn-sm .s{display:inline}
+  
+  .cv li{grid-template-columns:minmax(0,1fr);gap:2px}
+}
+</style>
+</head>
+<body>
+
+<header class="top">
+  <nav class="wrap nav" aria-label="Main navigation">
+    <a class="logo" href="#top" aria-label="Profit Chefs, home">
+      <svg class="mark" width="156.4" height="20.5" viewBox="0 0 258.89 34.00" role="img" aria-label="Profit Chefs"><g transform="translate(0.00,0.00) scale(0.8718)"><g transform="translate(8.290,0) skewX(-12)"><rect x="0" y="21" width="11" height="18" rx="3" class="lp"/><rect x="13.5" y="11" width="11" height="28" rx="3" class="lp"/><rect x="27" y="0" width="11" height="39" rx="3" class="la"/></g></g><path d="M55.98 29V4.97H69.2Q71.65 4.97 73.38 5.96Q75.12 6.96 76.04 8.73Q76.97 10.49 76.97 12.87Q76.97 15.32 76.01 17.1Q75.05 18.89 73.28 19.89Q71.51 20.88 69.06 20.88H62.24V29ZM62.24 16.06H67.59Q69.06 16.06 69.83 15.23Q70.6 14.41 70.6 12.94Q70.6 11.89 70.27 11.23Q69.94 10.56 69.27 10.2Q68.61 9.83 67.59 9.83H62.24ZM79.94 29V10.56H84.67L85.09 13.4H85.33Q85.75 12.45 86.36 11.7Q86.98 10.95 87.87 10.53Q88.76 10.11 89.85 10.11Q90.47 10.11 91 10.23Q91.52 10.35 91.77 10.49V15.5H89.95Q88.87 15.5 88.04 15.79Q87.22 16.09 86.7 16.7Q86.17 17.31 85.93 18.19Q85.68 19.06 85.68 20.22V29ZM102.75 29.42Q99.68 29.42 97.49 28.37Q95.3 27.32 94.13 25.17Q92.96 23.02 92.96 19.76Q92.96 16.51 94.13 14.38Q95.3 12.24 97.49 11.19Q99.68 10.14 102.75 10.14Q105.87 10.14 108.06 11.19Q110.24 12.24 111.41 14.38Q112.59 16.51 112.59 19.76Q112.59 23.02 111.41 25.17Q110.24 27.32 108.06 28.37Q105.87 29.42 102.75 29.42ZM102.75 25.26Q104.19 25.26 105.08 24.7Q105.97 24.14 106.38 23.07Q106.78 22 106.78 20.43V19.13Q106.78 17.56 106.38 16.48Q105.97 15.39 105.08 14.85Q104.19 14.31 102.75 14.31Q101.36 14.31 100.46 14.85Q99.57 15.39 99.17 16.48Q98.77 17.56 98.77 19.13V20.43Q98.77 22 99.17 23.07Q99.57 24.14 100.46 24.7Q101.36 25.26 102.75 25.26ZM116.89 29V14.73H114.27V10.56H116.89V9.06Q116.89 7.13 117.54 5.86Q118.18 4.58 119.48 3.95Q120.77 3.32 122.66 3.32Q123.19 3.32 123.82 3.39Q124.45 3.46 125.06 3.6Q125.67 3.74 126.06 3.92V7.48H124.38Q123.4 7.48 122.99 7.9Q122.59 8.32 122.59 9.2V10.56H126.06V14.73H122.59V29ZM128.36 8.08V3.67H134.1V8.08ZM128.36 29V10.56H134.1V29ZM144.91 29.42Q143.13 29.42 141.89 28.88Q140.64 28.34 140.03 27.25Q139.42 26.17 139.42 24.63V14.73H137.01V10.56H139.59L140.78 5.17H145.12V10.56H148.73V14.73H145.12V23.23Q145.12 24.21 145.51 24.73Q145.89 25.26 146.91 25.26H148.73V28.83Q148.27 28.97 147.59 29.12Q146.91 29.28 146.21 29.35Q145.51 29.42 144.91 29.42ZM170.03 29.42Q166.15 29.42 163.44 28.07Q160.73 26.73 159.33 23.96Q157.93 21.2 157.93 16.97Q157.93 10.74 161.06 7.64Q164.19 4.55 170.03 4.55Q173.29 4.55 175.8 5.65Q178.32 6.75 179.74 8.94Q181.16 11.12 181.16 14.38H175.03Q175.03 12.84 174.42 11.73Q173.81 10.63 172.71 10.04Q171.61 9.44 170.03 9.44Q168.07 9.44 166.81 10.25Q165.55 11.05 164.96 12.56Q164.36 14.06 164.36 16.2V17.77Q164.36 19.9 164.96 21.43Q165.55 22.95 166.8 23.73Q168.04 24.52 170 24.52Q171.68 24.52 172.85 23.96Q174.02 23.4 174.63 22.3Q175.24 21.2 175.24 19.66H181.16Q181.16 22.91 179.78 25.08Q178.39 27.25 175.89 28.34Q173.39 29.42 170.03 29.42ZM184.83 29V3.67H190.57V12.56H190.81Q191.41 11.82 192.27 11.28Q193.12 10.74 194.17 10.44Q195.22 10.14 196.34 10.14Q198.33 10.14 199.72 10.88Q201.1 11.61 201.83 13.08Q202.57 14.55 202.57 16.83V29H196.83V17.63Q196.83 16.86 196.64 16.32Q196.45 15.78 196.1 15.39Q195.75 15.01 195.22 14.83Q194.7 14.66 194.03 14.66Q193.02 14.66 192.25 15.13Q191.48 15.6 191.02 16.39Q190.57 17.17 190.57 18.22V29ZM215.86 29.42Q212.71 29.42 210.51 28.39Q208.31 27.36 207.13 25.22Q205.96 23.09 205.96 19.76Q205.96 16.51 207.12 14.38Q208.27 12.24 210.44 11.19Q212.61 10.14 215.65 10.14Q218.66 10.14 220.74 11.16Q222.82 12.17 223.91 14.27Q224.99 16.37 224.99 19.69V20.92H211.77Q211.77 22.39 212.19 23.4Q212.61 24.42 213.48 24.94Q214.36 25.47 215.83 25.47Q216.7 25.47 217.37 25.26Q218.03 25.05 218.49 24.64Q218.94 24.24 219.19 23.68Q219.43 23.12 219.43 22.42H224.99Q224.99 24.1 224.38 25.41Q223.77 26.73 222.58 27.62Q221.39 28.51 219.69 28.97Q218 29.42 215.86 29.42ZM211.8 17.73H219.15Q219.15 16.83 218.92 16.14Q218.7 15.46 218.26 15.01Q217.82 14.55 217.21 14.32Q216.6 14.1 215.79 14.1Q214.53 14.1 213.69 14.52Q212.85 14.94 212.4 15.74Q211.94 16.55 211.8 17.73ZM229.33 29V14.73H226.71V10.56H229.33V9.06Q229.33 7.13 229.98 5.86Q230.63 4.58 231.92 3.95Q233.22 3.32 235.1 3.32Q235.63 3.32 236.26 3.39Q236.89 3.46 237.5 3.6Q238.11 3.74 238.5 3.88V7.48H236.82Q235.84 7.48 235.44 7.9Q235.03 8.32 235.03 9.2V10.56H238.5V14.73H235.03V29ZM248.71 29.42Q246.89 29.42 245.3 29.03Q243.71 28.65 242.5 27.92Q241.3 27.18 240.61 26.1Q239.93 25.01 239.93 23.58Q239.93 23.44 239.93 23.31Q239.93 23.19 239.97 23.09H245.39Q245.39 23.16 245.39 23.24Q245.39 23.33 245.39 23.4Q245.43 24.17 245.9 24.68Q246.37 25.19 247.14 25.41Q247.91 25.64 248.82 25.64Q249.48 25.64 250.24 25.5Q250.99 25.36 251.51 25.01Q252.04 24.66 252.04 24Q252.04 23.26 251.39 22.88Q250.74 22.49 249.68 22.23Q248.61 21.97 247.38 21.72Q246.16 21.44 244.92 21.09Q243.68 20.74 242.64 20.13Q241.61 19.52 240.98 18.54Q240.35 17.56 240.35 16.06Q240.35 14.45 241.03 13.31Q241.72 12.17 242.91 11.47Q244.1 10.77 245.65 10.46Q247.21 10.14 248.96 10.14Q250.57 10.14 252.02 10.46Q253.47 10.77 254.64 11.42Q255.82 12.07 256.48 13.06Q257.15 14.06 257.15 15.39Q257.15 15.57 257.13 15.76Q257.11 15.95 257.11 16.02H251.72V15.74Q251.72 15.15 251.34 14.76Q250.95 14.38 250.29 14.15Q249.62 13.92 248.82 13.92Q248.29 13.92 247.79 14.01Q247.28 14.1 246.86 14.25Q246.44 14.41 246.18 14.69Q245.92 14.97 245.92 15.39Q245.92 15.92 246.37 16.25Q246.82 16.58 247.61 16.79Q248.4 17 249.34 17.24Q250.64 17.52 252.07 17.82Q253.51 18.12 254.78 18.66Q256.06 19.2 256.85 20.27Q257.64 21.34 257.64 23.19Q257.64 24.94 256.94 26.15Q256.24 27.36 255.01 28.07Q253.79 28.79 252.18 29.1Q250.57 29.42 248.71 29.42Z" fill="currentColor"/></svg>
+    </a>
+    <ul class="links">
+      <li><a href="#who-we-help">Who we help</a></li>
+      <li><a href="#about">About us</a></li>
+      <li><a href="#what-we-do">What we do</a></li>
+      <li><a href="#ai">AI</a></li>
+      <li><a href="#how-we-work">How we work</a></li>
+    </ul>
+    <div class="lang" role="group" aria-label="Language"><a href="/" hreflang="cs" lang="cs"><svg class="flag" viewBox="0 0 30 20" width="21" height="14" aria-hidden="true"><rect width="30" height="20" fill="#D7141A"/><rect width="30" height="10" fill="#fff"/><path d="M0 0L15 10L0 20Z" fill="#11457E"/></svg><span>CZ</span></a><a href="/en/" hreflang="en" lang="en" aria-current="page"><svg class="flag" viewBox="0 0 60 30" width="21" height="14" aria-hidden="true" preserveAspectRatio="none"><clipPath id="uk-c"><path d="M30 15h30v15zv15H0zH0V0zV0h30z"/></clipPath><path d="M0 0v30h60V0z" fill="#012169"/><path d="M0 0l60 30m0-30L0 30" stroke="#fff" stroke-width="6"/><path d="M0 0l60 30m0-30L0 30" clip-path="url(#uk-c)" stroke="#C8102E" stroke-width="4"/><path d="M30 0v30M0 15h60" stroke="#fff" stroke-width="10"/><path d="M30 0v30M0 15h60" stroke="#C8102E" stroke-width="6"/></svg><span>EN</span></a></div>
+    <a class="btn btn-sm" href="#contact"><span class="l">Book a meeting</span><span class="s">Contact</span></a>
+    <details class="mnav" id="mnav">
+      <summary aria-label="Menu"><svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><path d="M3 5h14M3 10h14M3 15h14" stroke="currentColor" stroke-width="2" stroke-linecap="round" fill="none"/></svg></summary>
+      <ul>
+        <li><a href="#who-we-help">Who we help</a></li>
+        <li><a href="#about">About us</a></li>
+        <li><a href="#what-we-do">What we do</a></li>
+      <li><a href="#ai">AI</a></li>
+        <li><a href="#how-we-work">How we work</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </details>
+  </nav>
+</header>
+
+<main id="top">
+
+<div class="hero">
+  <div class="wrap hero-grid">
+    <div class="hero-copy">
+      <h1>More profit, fewer headaches. We show you how and help you make it happen.</h1>
+      <p class="lead">One of us knows how to run a company: finance, operations and people. The other knows how to bring it customers through marketing and online sales. We work on your company together, because more orders only help if the company makes money on them and operations can handle them.</p>
+      <div class="cta-row">
+        <a class="btn" href="#contact">Book a meeting</a>
+      </div>
+      <p class="for">For manufacturers, distributors and online stores with annual revenue from CZK 5 million to several hundred million.</p>
+    </div>
+    <div class="duo">
+      <figure><img src="/petr.jpg" alt="Petr Jakubek" width="900" height="900"><figcaption><b>Petr Jakubek</b><span>management, finance and digitalization</span></figcaption></figure>
+      <figure><img src="/matej.jpg" alt="Matěj Slezák" width="900" height="900"><figcaption><b>Matěj Slezák</b><span>growth, marketing and online sales</span></figcaption></figure>
+    </div>
+  </div>
+</div>
+
+<div class="wrap">
+  <div class="stats" aria-label="Our experience in numbers">
+    <ul>
+      <li><b>18 years</b><span>Petr in company leadership</span></li>
+      <li><b>9 countries</b><span>where Petr has run companies and their operations</span></li>
+      <li><b>10+ years</b><span>Matěj in online sales</span></li>
+      <li><b>300+</b><span>online stores and companies Matěj has advised</span></li>
+      <li><b>500+</b><span>videos on marketing, online stores and AI</span></li>
+    </ul>
+  </div>
+</div>
+
+<section id="who-we-help" aria-labelledby="h-who">
+  <div class="wrap">
+    <div class="head"><h2 id="h-who">Companies we work with</h2></div>
+    <div class="who">
+      <article>
+        <svg viewBox="0 0 48 48" width="44" height="44" aria-hidden="true"><path class="ic" d="M6 42V22l11 7v-7l11 7V10h8v32z"/><path class="ic" d="M4 42h40"/><rect class="ia" x="30" y="4" width="4" height="6" rx="1"/><rect class="ia" x="12" y="33" width="5" height="5"/><rect class="ia" x="22" y="33" width="5" height="5"/></svg>
+        <h3>Manufacturers</h3>
+        <p>You know how to make things and there is demand for your products. But you run the company mostly on instinct and gut feeling. It depends on a few people and you sell almost nothing online.</p>
+      </article>
+      <article>
+        <svg viewBox="0 0 48 48" width="44" height="44" aria-hidden="true"><rect class="ic" x="5" y="24" width="16" height="16" rx="1.5"/><rect class="ic" x="23" y="24" width="16" height="16" rx="1.5"/><rect class="ic" x="14" y="8" width="16" height="16" rx="1.5"/><path class="ia" d="M20 8h4v6h-4zM11 24h4v6h-4zM29 24h4v6h-4z"/></svg>
+        <h3>Distribution and wholesale</h3>
+        <p>Orders come in by phone and email. Margins are thin and you don&#39;t really know which customers make you money and which don&#39;t.</p>
+      </article>
+      <article>
+        <svg viewBox="0 0 48 48" width="44" height="44" aria-hidden="true"><path class="ic" d="M4 8h6l5 22h21l4-15H13"/><circle class="ia" cx="18" cy="38" r="3.5"/><circle class="ia" cx="33" cy="38" r="3.5"/></svg>
+        <h3>Online stores</h3>
+        <p>There are plenty of orders, but not much is left at the end of the year. Cash is tied up in stock and most of the work ends up on your desk. Or you are only just thinking about an online store.</p>
+      </article>
+    </div>
+    <div class="entry" id="czech-market">
+      <div>
+        <h3>Entering the Czech market?</h3>
+        <p>We help foreign manufacturers, distributors and online stores launch and grow in the Czech Republic. Petr has run local subsidiaries of international groups, Matěj knows how Czech customers buy online.</p>
+        <a class="link" href="#contact">Talk to us about your plans</a>
+      </div>
+      <ul>
+        <li><b>Market and pricing:</b> competition, prices and positioning for Czech customers</li>
+        <li><b>Online sales:</b> a localized website or online store, Czech payment and delivery habits, marketing that works here</li>
+        <li><b>Local operations:</b> finance, reporting to headquarters, local suppliers and partners</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section id="about" class="band" aria-labelledby="h-about">
+  <div class="wrap">
+    <div class="head">
+      <h2 id="h-about">Who you will be talking to</h2>
+      <p class="lead">There are two of us. Each has his own field and years of experience in it. But we both work on your company.</p>
+    </div>
+    <div class="people">
+      <article class="person">
+        <div class="person-head">
+          <img src="/petr.jpg" alt="" width="900" height="900">
+          <div>
+            <h3>Petr Jakubek</h3>
+            <span class="role">Management, finance and digitalization</span>
+          </div>
+          <a class="li-link" href="https://www.linkedin.com/in/petr-jakubek-74b2298a/" aria-label="Petr Jakubek on LinkedIn"><span aria-hidden="true">in</span></a>
+        </div>
+        <p class="sum">18 years in company leadership across 9 countries, from manufacturing to multinational groups. As managing director and board member he was responsible for results, finance and operations, and led ERP implementations.</p>
+        <ul class="cv">
+          <li><span class="y">2024 - 2026</span><span><b>ALINVEST</b><br><span class="d">CFO and board member, support for MTX Group digitalization projects</span></span></li>
+          <li><span class="y">2022 - 2024</span><span><b>Metso (Balkans)</b><br><span class="d">managing director, direct responsibility for finance, ICT, governance and HSE</span></span></li>
+          <li><span class="y">2021 - 2022</span><span><b>MAPRO</b><br><span class="d">head of the automation division, full responsibility for division results</span></span></li>
+          <li><span class="y">2016 - 2021</span><span><b>Metso (Eastern Europe)</b><br><span class="d">managing director, direct responsibility for finance, ICT, governance and HSE</span></span></li>
+          <li><span class="y">2011 - 2016</span><span><b>Austin Powder</b><br><span class="d">finance manager of two subsidiaries, mergers in the Czech Republic and Slovakia, ERP implementation</span></span></li>
+          <li><span class="y">2008 - 2011</span><span><b>Exerion</b><br><span class="d">economist and analyst</span></span></li>
+        </ul>
+      </article>
+      <article class="person">
+        <div class="person-head">
+          <img src="/matej.jpg" alt="" width="900" height="900">
+          <div>
+            <h3>Matěj Slezák</h3>
+            <span class="role">Growth, marketing and online sales</span>
+          </div>
+          <a class="li-link" href="https://www.linkedin.com/in/matej-slezak/" aria-label="Matěj Slezák on LinkedIn"><span aria-hidden="true">in</span></a>
+        </div>
+        <p class="sum">For over 10 years he has led online sales and marketing for companies, from strategy to measurable results. He has advised more than 300 online stores and companies, founded and ran the international startup Localgrapher.com (and sold his stake), and co-founded OnlineMediator.cz.</p>
+        <ul class="cv">
+          <li><span class="y">2020 - now</span><span><b>MatejSlezak.cz</b><br><span class="d">advisor on online stores and online sales, 500+ videos on marketing, online stores and AI</span></span></li>
+          <li><span class="y">2023 - now</span><span><b>OnlineMediator.cz</b><br><span class="d">co-founder of a non-profit for out-of-court resolution of consumer disputes</span></span></li>
+          <li><span class="y">2015 - 2023</span><span><b>Localgrapher.com</b><br><span class="d">founder and CEO of an international startup, sold his stake</span></span></li>
+          <li><span class="y">2018 - 2019</span><span><b>Legalu and Joblungo</b><br><span class="d">partner, sale of the projects to the DeCP consortium</span></span></li>
+          <li><span class="y">2013 - 2016</span><span><b>European Consumer Centre Czech Republic</b><br><span class="d">lawyer: cross-border disputes, negotiations with traders</span></span></li>
+        </ul>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="what-we-do" aria-labelledby="h-what">
+  <div class="wrap">
+    <div class="head">
+      <h2 id="h-what">Sound familiar?</h2>
+      <p class="lead">If you catch yourself saying any of these, we should talk.</p>
+    </div>
+    <div class="branches">
+      <div class="branch">
+        <div>
+          <h3>Management, finance and digitalization</h3>
+        </div>
+        <ul class="quotes">
+          <li>“I know what&#39;s in the bank. What we actually earned, I only find out from the accountant.”</li>
+          <li>“Revenue keeps growing, but at the end of the year I&#39;m left with the same amount.”</li>
+          <li>“Everything goes through me. If I leave for two weeks, the company grinds to a halt.”</li>
+          <li>“Every report is a different Excel file and the numbers never match.”</li>
+          <li>“We have an ERP, but we use maybe 30% of it.”</li>
+          <li>“We retype invoices by hand and approve them by email.”</li>
+        </ul>
+        <p class="cap">What we do about it</p>
+        <ul class="svc svc-blocks">
+          <li><b>Running the company:</b> strategy and a 1-3 year plan, managing by numbers instead of gut feeling, clear responsibilities and authority, a company that doesn&#39;t depend on the owner, dealing with banks and investors</li>
+          <li><b>Finance and controlling:</b> profit by customer and product, margins, cash flow, budgeting, clear reporting for the owner</li>
+          <li><b>Operations and processes:</b> purchasing, warehouse, production and orders, procedures the team follows even without you</li>
+          <li><b>Internal digitalization:</b> choosing and implementing an ERP, electronic invoices and documents (data capture, approval, archiving), planning and reporting in Power BI instead of dozens of Excel files, automating routine work</li>
+        </ul>
+      </div>
+      <div class="branch">
+        <div>
+          <h3>Growth, marketing and online sales</h3>
+        </div>
+        <ul class="quotes">
+          <li>“We&#39;re missing the boat on online sales. I just don&#39;t know where to start without throwing money away.”</li>
+          <li>“Customers order by phone and email, and people in the office spend half the day retyping it.”</li>
+          <li>“We have an online store, but nobody really looks after it. And it could be making money.”</li>
+        </ul>
+        <p class="cap">What we do about it</p>
+        <ul class="svc svc-blocks">
+          <li><b>Sales and marketing strategy:</b> who to sell what to and at what price, choosing markets and channels, pricing, a marketing plan and budget tied to margins</li>
+          <li><b>Online sales:</b> briefing and overseeing an online store or website, a B2B ordering portal for customers, selling abroad</li>
+          <li><b>Marketing you can measure:</b> advertising, marketing reporting for the owner, managing agencies and suppliers</li>
+          <li><b>Customer-facing digitalization:</b> CRM, marketing and customer service automation, connecting the online store to the warehouse and invoicing</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="ai" class="band" aria-labelledby="h-ai">
+  <div class="wrap">
+    <div class="head">
+      <h2 id="h-ai">AI across the company</h2>
+      <p class="lead">We bring in AI where it saves time and money: in the office, in the warehouse and in sales. We start with simple tools and train the team. For more complex solutions we bring in proven specialists and make sure they deliver results.</p>
+    </div>
+    <div class="rows">
+      <div class="row"><h3>Inside the company</h3><p>Document data capture and sorting, assistants for routine tasks, faster analyses and reports, an internal knowledge base.</p></div>
+      <div class="row"><h3>Customer-facing</h3><p>AI in sales, marketing and customer service.</p></div>
+      <div class="row"><h3>People</h3><p>We train the team to use AI safely and sensibly. AI is an assistant, not a replacement for people.</p></div>
+      <div class="row"><h3>More complex solutions</h3><p>For ERP integrations, custom applications and agents we work with proven specialists. We oversee the brief, the benefit and the result.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="management" aria-labelledby="h-mgmt">
+  <div class="wrap">
+    <div class="head">
+      <h2 id="h-mgmt">Fractional and interim management</h2>
+      <p class="lead">Experienced leadership for the company, finance, operations, sales and marketing, or digitalization. Part-time or for a transition period.</p>
+    </div>
+    <div class="rows">
+      <div class="row"><h3>Fractional management</h3><p>Part-time leadership over the long term, for example 1-2 days a week. For companies that need an experienced person in management, but not full-time.</p></div>
+      <div class="row"><h3>Interim management</h3><p>When a company loses a key person or goes through a major change, we take over leadership of the company, finance, operations or sales and marketing for a transition period and hand it over to a team that is ready.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="why-two" class="band" aria-labelledby="h-why">
+  <div class="wrap">
+    <div class="head">
+      <h2 id="h-why">Why two of us</h2>
+      <p class="lead">Marketing is usually handled by an agency, the numbers by an accountant and operations by someone else. Each sees only their own area. We look at the whole company.</p>
+    </div>
+    <div class="rows">
+      <div class="row"><h3>Orders you actually make money on</h3><p>Matěj works on winning more orders. Petr calculates what is left after discounts, shipping and costs, and plans so the company can produce and deliver them on time.</p></div>
+      <div class="row"><h3>Digitalization that fits together</h3><p>We don&#39;t build online stores or systems ourselves. Petr handles digitalization inside the company: documents, invoices, ERP, planning and reporting. Matěj handles the customer-facing side: online store, marketing and CRM. We help you choose suppliers and make sure everything fits together.</p></div>
+      <div class="row"><h3>We both keep it on track</h3><p>You don&#39;t have to check whether your agency, accountant and suppliers contradict each other. We get to know your company, agree on a plan with you and both make sure it gets done.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="how-we-work" aria-labelledby="h-how">
+  <div class="wrap">
+    <div class="head"><h2 id="h-how">How we work</h2></div>
+    <ol class="steps">
+      <li><b>Free initial consultation</b><em>at your company</em><span>You tell us what is bothering you. We tell you whether we can help with it or not.</span></li>
+      <li><b>Company diagnostics</b><em>2-3 days, paid</em><span>We go through your numbers, processes, website or online store. AI speeds up the routine analysis, so you soon know where the company loses the most and where to start.</span></li>
+      <li><b>Putting changes in place</b><em>with your people</em><span>We implement changes together with your people, so they can keep them going on their own. Where development or a new system is needed, we recommend a supplier or keep an eye on yours.</span></li>
+    </ol>
+  </div>
+</section>
+
+<section id="contact" class="contact" aria-labelledby="h-contact">
+  <div class="wrap">
+    <h2 id="h-contact">Write to us, or just call one of us.</h2>
+    <p class="intro">We will arrange a meeting at your company and talk through what is bothering you most right now.</p>
+    <div class="contact-grid">
+      <form class="form" id="contact-form" novalidate>
+        <input type="checkbox" name="botcheck" id="cf-botcheck" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+        <div class="f2">
+          <label for="cf-name">Full name<input id="cf-name" name="name" type="text" autocomplete="name" required></label>
+          <label for="cf-company">Company<input id="cf-company" name="company" type="text" autocomplete="organization"></label>
+        </div>
+        <div class="f2">
+          <label for="cf-email">Email<input id="cf-email" name="email" type="email" autocomplete="email" required></label>
+          <label for="cf-phone">Phone<input id="cf-phone" name="phone" type="tel" autocomplete="tel"></label>
+        </div>
+        <label for="cf-topic">What do you need help with
+          <select id="cf-topic" name="topic">
+            <option>Running the company</option>
+            <option>Finance and operations</option>
+            <option>Digitalization and ERP</option>
+            <option>Online sales and marketing</option>
+            <option>AI in the company</option>
+            <option>Entering the Czech market</option>
+            <option>Not sure yet, probably a bit of everything</option>
+          </select>
+        </label>
+        <label for="cf-msg">Message<textarea id="cf-msg" name="message" rows="4" placeholder="What your company does and what you are dealing with right now. A few sentences are enough."></textarea></label>
+        <div class="form-foot">
+          <button class="btn" type="submit">Send message</button>
+          <p class="form-note">We will get back to you within one business day. We use the details from this form only to reply to you.</p>
+          <p class="form-status" id="cf-status" role="status"></p>
+        </div>
+      </form>
+      <div class="cards">
+        <div class="card">
+          <h3>Petr Jakubek</h3>
+          <span class="role">Management, finance and digitalization</span>
+          <dl>
+            <div><dt>Phone</dt><dd><a href="tel:+420734760635">+420 734 760 635</a></dd></div>
+            <div><dt>Email</dt><dd><a href="mailto:petr@profitchefs.cz">petr@profitchefs.cz</a></dd></div>
+          </dl>
+        </div>
+        <div class="card">
+          <h3>Matěj Slezák</h3>
+          <span class="role">Growth, marketing and online sales</span>
+          <dl>
+            <div><dt>Phone</dt><dd><a href="tel:+420774180383">+420 774 180 383</a></dd></div>
+            <div><dt>Email</dt><dd><a href="mailto:matej@profitchefs.cz">matej@profitchefs.cz</a></dd></div>
+          </dl>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>Profit Chefs, 2026</span>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var mnav=document.getElementById("mnav");
+  if(mnav){mnav.addEventListener("click",function(e){if(e.target.closest("a"))mnav.removeAttribute("open");});}
+  var FORM_KEY="a47ab9be-ea37-43a8-8be1-7e95291e6e4f"; // Web3Forms, verejny klic, zpravy chodi na info@profitchefs.cz
+  var form=document.getElementById("contact-form"),status=document.getElementById("cf-status");
+  if(form){form.addEventListener("submit",function(e){
+    e.preventDefault();
+    var v=function(id){return document.getElementById(id).value.trim();};
+    var name=v("cf-name"),email=v("cf-email");
+    if(!name||!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email)){status.textContent="Please enter your name and a valid email address.";return;}
+    if(document.getElementById("cf-botcheck").checked){return;}
+    if(!FORM_KEY){status.textContent="The form is not connected yet. Please email or call us.";return;}
+    var btn=form.querySelector("button[type=submit]");btn.disabled=true;status.textContent="Sending...";
+    fetch("https://api.web3forms.com/submit",{method:"POST",headers:{"Content-Type":"application/json","Accept":"application/json"},body:JSON.stringify({
+      access_key:FORM_KEY,replyto:email,subject:"[EN] Poptávka z webu profitchefs.cz - "+v("cf-topic"),from_name:"Web Profit Chefs",
+      "Jméno":name,"Firma":v("cf-company"),email:email,"Telefon":v("cf-phone"),"Téma":v("cf-topic"),"Zpráva":v("cf-msg")})})
+    .then(function(r){return r.json();}).then(function(d){
+      if(d&&d.success){form.reset();status.textContent="Thank you, your message has been sent. We will get back to you within one business day.";}
+      else{status.textContent="The message could not be sent. Please email or call us.";}
+    }).catch(function(){status.textContent="The message could not be sent. Please email or call us.";})
+    .then(function(){btn.disabled=false;});
+  });}
+})();
+</script>
+</body>
+</html>
