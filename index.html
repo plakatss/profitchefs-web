@@ -506,6 +506,9 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 (function(){
   var mnav=document.getElementById("mnav");
   if(mnav){mnav.addEventListener("click",function(e){if(e.target.closest("a"))mnav.removeAttribute("open");});}
+  var LEAD_URL="https://leady-formular.matej-3a7.workers.dev"; // Cloudflare Worker: zapis leadu do Notionu (Leady), prazdne = vypnuto
+  var TEMA={"Running the company":"Řízení firmy","Finance and operations":"Finance a provoz","Digitalization and ERP":"Digitalizace a ERP","Online sales and marketing":"Online prodej a marketing","AI in the company":"AI ve firmě","Entering the Czech market":"Vstup na český trh"};
+  var tema=function(t){if(/nevím|not sure/i.test(t))return "Ještě nevím";return TEMA[t]||t;};
   var FORM_KEY="a47ab9be-ea37-43a8-8be1-7e95291e6e4f"; // Web3Forms, verejny klic, zpravy chodi na info@profitchefs.cz
   var form=document.getElementById("contact-form"),status=document.getElementById("cf-status");
   if(form){form.addEventListener("submit",function(e){
@@ -515,7 +518,9 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
     if(!name||!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email)){status.textContent="Vyplňte prosím jméno a platný e-mail.";return;}
     if(document.getElementById("cf-botcheck").checked){return;}
     if(!FORM_KEY){status.textContent="Formulář ještě zapojujeme. Napište nám prosím na e-mail nebo zavolejte.";return;}
-    var btn=form.querySelector("button[type=submit]");btn.disabled=true;status.textContent="Odesílám...";
+    var btn=form.querySelector("button[type=submit]");btn.disabled=true;
+    if(LEAD_URL){try{fetch(LEAD_URL,{method:"POST",keepalive:true,headers:{"Content-Type":"application/json"},body:JSON.stringify({jmeno:name,email:email,firma:v("cf-company"),telefon:v("cf-phone"),zprava:v("cf-msg"),tema:tema(v("cf-topic")),lang:"cs"})}).catch(function(){});}catch(_){}}
+    status.textContent="Odesílám...";
     fetch("https://api.web3forms.com/submit",{method:"POST",headers:{"Content-Type":"application/json","Accept":"application/json"},body:JSON.stringify({
       access_key:FORM_KEY,replyto:email,subject:"Poptávka z webu profitchefs.cz - "+v("cf-topic"),from_name:"Web Profit Chefs",
       "Jméno":name,"Firma":v("cf-company"),email:email,"Telefon":v("cf-phone"),"Téma":v("cf-topic"),"Zpráva":v("cf-msg")})})
